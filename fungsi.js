@@ -1,4 +1,5 @@
-console.log('fungis pertama');
-
 const add = (a, b) => a + b;
 console.log(add(1,2));
+
+const subtract = (a, b) => a - b;
+console.log('ini pengurangan');
